@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Contact form</title>
+</head>
+<body>
+  <div>
+    <form>
+      <fieldset>
+        <legend>Contact Us</legend>
+        <div>
+          <label for="">First Name</label>
+          <input type="text" name="first_name">
+          <p>This field is required</p>
+        </div>
+        <div>
+          <label for="">Last Name</label>
+          <input type="text" name="last_name">
+          <p>This field is required</p>
+        </div>
+        <div>
+          <label for="">Email Address</label>
+          <input type="email" name="email">
+          <p>Please enter a valid email address</p>
+          <p>This field is required</p>
+        </div>
+        <div>
+          <label for="">Query Type</label>
+          <div>
+            <input type="radio" name="query_type" value="General Enquiry">
+            <span>General Enquiry</span>
+          </div>
+          <div>
+            <input type="radio" name="query_type" value="Support Request">
+            <span>Support Request</span>
+          </div>
+          <p>Please select a query type</p>
+        </div>
+        <div>
+          <label for="">Message</label>
+          <textarea name="message" id=""></textarea>
+          <p>This field is required</p>
+        </div>
+        <div>
+          <input type="checkbox" name="informed_consent">
+          <label for="">I consent to being contacted by the team</label>
+          <p>To submit this form, please consent to being contacted</p>
+        </div>
+        <button type="submit">Submit</button>
+      </fieldset>
+      <div>
+        Message Sent!
+        Thanks for completing the form. We'll be in touch soon!   
+      </div>
+    </form>
+  </div>
+</body>
+</html>
